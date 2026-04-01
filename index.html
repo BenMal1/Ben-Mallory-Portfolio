@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ben Mallory — Mechanical Engineer</title>
+  <meta name="description" content="Mechanical engineer with hands-on experience in HVAC design, additive manufacturing, automated systems, and precision prototyping. FE Mechanical certified. Baylor University.">
+  <meta property="og:title" content="Ben Mallory — Mechanical Engineer">
+  <meta property="og:description" content="Portfolio of Ben Mallory, a mechanical engineer specializing in design, manufacturing, and automation.">
+
+  <!-- Fonts: Cabinet Grotesk (display) + Switzer (body) from Fontshare -->
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=switzer@300,400,500,600,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#main" class="sr-only" style="position:fixed;top:0;left:0;z-index:200;padding:8px 16px;background:var(--color-primary);color:var(--color-text-inverse);">Skip to content</a>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Ben Mallory — Home">
+        <!-- Inline SVG logo: stylized BM monogram / engineering mark -->
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-width="1.8"/>
+          <text x="16" y="21.5" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor" style="font-family:sans-serif;letter-spacing:-0.5px;">BM</text>
+        </svg>
+        <span>Ben Mallory</span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile navigation overlay -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <button class="mobile-nav__close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__content">
+
+        <div class="hero__badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          FE Mechanical Certified
+        </div>
+
+        <h1 class="hero__name">Ben Mallory</h1>
+
+        <p class="hero__tagline">Mechanical Engineer &middot; FE Certified</p>
+        <p style="font-family:var(--font-display);font-size:var(--text-base);font-weight:600;color:var(--color-text);letter-spacing:0.02em;margin-bottom:var(--space-4);">Designer. Builder. Problem Solver.</p>
+
+        <p class="hero__description">
+          Seeking roles in mechanical design, HVAC/MEP, and manufacturing&nbsp;/&nbsp;automation engineering.
+          Strong in taking ambiguous requirements and turning them into engineered solutions — through design, validation, fabrication, and deployment.
+        </p>
+
+        <div class="hero__metrics">
+          <div class="hero__metric">
+            <span class="hero__metric-value">3.82</span>
+            <span class="hero__metric-label">GPA — Baylor University</span>
+          </div>
+          <div class="hero__metric">
+            <span class="hero__metric-value">4</span>
+            <span class="hero__metric-label">engineering internships</span>
+          </div>
+          <div class="hero__metric">
+            <span class="hero__metric-value">$3.8B</span>
+            <span class="hero__metric-label">SAN airport expansion (ACCO)</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="hero__cta">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">About</p>
+          <h2 class="section-title">Background</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text fade-in">
+            <p>
+              I'm a mechanical engineering senior at Baylor University with hands-on experience across HVAC design, additive manufacturing, automated systems, and precision prototyping. My work spans CAD modeling and FEA through fabrication, testing, and troubleshooting — and I'm comfortable operating at every stage.
+            </p>
+            <p>
+              Across three HVAC internships, I progressed from takeoffs and field QA to independently managing projects from architectural drawings through equipment schedules. In the lab, I operate and maintain a fleet of 15+ printers and multiple laser cutters, providing rapid DFM feedback and fabricating prototypes from engineering drawings.
+            </p>
+            <p>
+              Beyond technical work, I co-design labs and instructional materials as an Engineering Teaching Fellow, mentor students as an Engineering Ambassador, and helped lead Baylor Men's Rugby for four years — organizing drills, logistics, and defensive strategy.
+            </p>
+          </div>
+
+          <div class="about__highlights fade-in">
+            <div class="highlight-card">
+              <svg class="highlight-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              <div class="highlight-card__title">Analytical + Hands-On</div>
+              <div class="highlight-card__desc">MATLAB/Simulink modeling, SolidWorks FEA, and classical hand calcs — then building, testing, and iterating in the shop.</div>
+            </div>
+            <div class="highlight-card">
+              <svg class="highlight-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div class="highlight-card__title">Leadership & Communication</div>
+              <div class="highlight-card__desc">Teaching Fellow, Engineering Ambassador, rugby team leader. Clear communicator across faculty, students, contractors, and architects.</div>
+            </div>
+            <div class="highlight-card">
+              <svg class="highlight-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <div class="highlight-card__title">Academic Record</div>
+              <div class="highlight-card__desc">3.82 GPA, Dean's List 6 consecutive semesters, Business Administration minor. FE Mechanical certified.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS ==================== -->
+    <section class="section" id="projects" style="background: var(--color-surface-2);">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Projects</p>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">Technical ownership, quantified outcomes, and real engineering problems.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- ===== Automated Packaging System (Featured) ===== -->
+          <article class="project-card project-card--featured fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Capstone — Project Manager</p>
+              <h3 class="project-card__title">Automated Packaging System</h3>
+              <p class="project-card__context">Junior &amp; Senior Capstone · Team of 6</p>
+            </div>
+            <div class="project-card__body">
+              <div>
+                <div class="project-card__desc">
+                  <ul>
+                    <li>Served as Project Manager across both capstone phases and owned nearly all CAD assembly and mechanical integration in SolidWorks.</li>
+                    <li>Designed multi-stage automated packaging line with custom motor mounts, linkages, and guarding. Selected servos based on torque and inertia calculations.</li>
+                    <li>Resolved a 0.05″ linkage misalignment discovered during high-speed testing.</li>
+                    <li>Converted open production system into a closed-loop demonstration inside a display cabinet, implementing limit switch and beam-break sensor tracking.</li>
+                    <li>Designed wall-mounted HMI with custom keypad/LCD mount and DB-25 harness for centralized wiring and simplified service.</li>
+                    <li>Residual failures traced to gravity-fed dump section, informing future motorized redesign options.</li>
+                  </ul>
+                </div>
+              </div>
+              <div>
+                <div class="project-card__metrics">
+                  <span class="metric-tag">159 units/hr achieved</span>
+                  <span class="metric-tag">165% of 60 u/hr target</span>
+                  <span class="metric-tag">1 min 15 sec cycle time</span>
+                  <span class="metric-tag">50+ continuous cycles</span>
+                  <span class="metric-tag">&gt;97% success rate</span>
+                  <span class="metric-tag">0.05″ misalignment resolved</span>
+                </div>
+                <div class="project-card__tools">
+                  <span class="tool-tag">SolidWorks</span>
+                  <span class="tool-tag">Servo Selection</span>
+                  <span class="tool-tag">3D Printing</span>
+                  <span class="tool-tag">Limit Switch</span>
+                  <span class="tool-tag">Beam-Break Sensor</span>
+                  <span class="tool-tag">HMI Design</span>
+                  <span class="tool-tag">DB-25 Harness</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== High-Volume Precision Tolerancing ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Personal Project</p>
+              <h3 class="project-card__title">High-Volume Precision Tolerancing</h3>
+              <p class="project-card__context">Baylor Ornaments</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Produced 300+ custom ornaments with near-zero failure rate.</li>
+                <li>Tested five kerf offsets, converging on a 0.004″ interference-fit offset to eliminate glue entirely.</li>
+                <li>Designed a laser-cut jig to standardize orientation and remove the need for refocusing between runs.</li>
+              </ul>
+            </div>
+            <div class="project-card__metrics">
+              <span class="metric-tag">300+ ornaments</span>
+              <span class="metric-tag">Near-zero failure rate</span>
+              <span class="metric-tag">0.004″ interference fit</span>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">Laser Cutting</span>
+              <span class="tool-tag">Kerf Calibration</span>
+              <span class="tool-tag">Jig Design</span>
+              <span class="tool-tag">DFM</span>
+            </div>
+          </article>
+
+          <!-- ===== Dynamic Systems Modeling ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Coursework</p>
+              <h3 class="project-card__title">Dynamic Systems Modeling &amp; Analysis</h3>
+              <p class="project-card__context">Controls &amp; Dynamic Systems</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Quarter-car suspension: MATLAB/Simulink state-space model analyzing transient response to road inputs.</li>
+                <li>Flywheel and mass-spring-damper systems: transfer-function models studying settling time, damping, and stability.</li>
+                <li>Multi-car train dynamics: state-space simulation of coupled cars analyzing velocity and displacement under traction.</li>
+                <li>Ultrasonic NDA data processing in MATLAB to detect material defects.</li>
+              </ul>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">MATLAB</span>
+              <span class="tool-tag">Simulink</span>
+              <span class="tool-tag">State-Space</span>
+              <span class="tool-tag">Transfer Functions</span>
+              <span class="tool-tag">Ultrasonic NDA</span>
+            </div>
+          </article>
+
+          <!-- ===== Mechanism Selection Didactic Display ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Special Topics Course</p>
+              <h3 class="project-card__title">Mechanism Selection Didactic Display</h3>
+              <p class="project-card__context">Engineering Mechanism Flow Chart &amp; Demonstration Models</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Created a physical flow chart and portable mechanism demonstrators (lead screw, timing belt, linear actuator) to help students choose motion-conversion mechanisms.</li>
+                <li>Built robust teaching tools using machining, 3D printing, assembly, and GD&T documentation.</li>
+                <li>Designed to illustrate mechanism trade-offs in load, speed, precision, and cost.</li>
+              </ul>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">Machining</span>
+              <span class="tool-tag">3D Printing</span>
+              <span class="tool-tag">GD&T</span>
+              <span class="tool-tag">Lead Screw</span>
+              <span class="tool-tag">Timing Belt</span>
+              <span class="tool-tag">Linear Actuator</span>
+            </div>
+          </article>
+
+          <!-- ===== Axe Casting & Metallurgy ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Coursework</p>
+              <h3 class="project-card__title">Axe Casting &amp; Metallurgy</h3>
+              <p class="project-card__context">Materials &amp; Metallurgy</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Designed a single-component axe for casting.</li>
+                <li>Verified structural integrity and fatigue life through FEA.</li>
+                <li>Performed metallurgical analysis to validate material properties and casting quality.</li>
+              </ul>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">SolidWorks FEA</span>
+              <span class="tool-tag">Casting Design</span>
+              <span class="tool-tag">Metallurgical Analysis</span>
+              <span class="tool-tag">Fatigue Verification</span>
+            </div>
+          </article>
+
+          <!-- ===== AI Job Search Automation Tool ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Personal Project</p>
+              <h3 class="project-card__title">AI Job Search Automation Tool</h3>
+              <p class="project-card__context">Software &amp; Automation</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Built a web tool using Google Opal, AI Studio, LLM APIs, and a custom frontend.</li>
+                <li>Automated job tracking, tailored cover letter generation from job descriptions, and recruiter follow-up support.</li>
+              </ul>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">Google Opal</span>
+              <span class="tool-tag">AI Studio</span>
+              <span class="tool-tag">LLM APIs</span>
+              <span class="tool-tag">Custom Frontend</span>
+            </div>
+          </article>
+
+          <!-- ===== AI-Powered Scheduling Interface ===== -->
+          <article class="project-card fade-in">
+            <div class="project-card__header">
+              <p class="project-card__type">Personal Project</p>
+              <h3 class="project-card__title">AI-Powered Scheduling Interface</h3>
+              <p class="project-card__context">Software &amp; Automation</p>
+            </div>
+            <div class="project-card__desc">
+              <ul>
+                <li>Developed a natural-language scheduling interface enabling plain-English scheduling workflow.</li>
+                <li>Integrated OpenAI API with Google Calendar API for seamless event creation and management.</li>
+              </ul>
+            </div>
+            <div class="project-card__tools">
+              <span class="tool-tag">OpenAI API</span>
+              <span class="tool-tag">Google Calendar API</span>
+              <span class="tool-tag">Natural Language Processing</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Experience</p>
+          <h2 class="section-title">Professional &amp; Academic Roles</h2>
+        </div>
+
+        <div class="experience-list">
+
+          <!-- MA Engineers -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Junior Project Engineer</h3>
+              <span class="exp-item__company">MA Engineers</span>
+            </div>
+            <p class="exp-item__meta">San Diego, CA · May 2021 – Aug 2021 &amp; May 2025 – Aug 2025</p>
+            <ul class="exp-item__details">
+              <li>Contributed to approximately 14 K-12 and higher-education HVAC projects across two summer internships, progressing from support to functioning at a junior project engineer level.</li>
+              <li>Built and refined equipment schedules from vendor spec sheets using Excel, sizing pumps, fans, and ductwork for AHUs, VAVs, fan coils, and ducted fan coils.</li>
+              <li>Modeled room-by-room loads and system performance using EnergyPro, Trane TRACE, and HAP guided by Revit BIM models.</li>
+              <li>Provided load and equipment-sizing calculations that led principals to revisit original sketches, rezoning equipment and duct distribution based on the analysis.</li>
+              <li>Participated in design coordination meetings with architects, balancing mechanical placement with aesthetics and maintainability.</li>
+              <li>Responded to multiple RFIs, clarifying design intent and resolving field questions from contractors.</li>
+              <li>In the second stint, independently took projects from architectural drawings to nearly complete equipment schedules with selected capacities and component data.</li>
+            </ul>
+          </div>
+
+          <!-- ACCO Engineered Solutions -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Project Group Intern</h3>
+              <span class="exp-item__company">ACCO Engineered Solutions</span>
+            </div>
+            <p class="exp-item__meta">San Diego, CA · May 2024 – Aug 2024</p>
+            <ul class="exp-item__details">
+              <li>Provided project support for the new SAN airport terminal, working primarily on airside ductwork with secondary plumbing exposure.</li>
+              <li>Split time roughly 60–70% in the project trailer reviewing drawings and RFIs, with the remainder in the field tracking progress and verifying as-built conditions.</li>
+              <li>Conducted QA walks using highlighted plan sets and structured checklists, logging issues and progress in Procore and Bluebeam.</li>
+              <li>Verified equipment locations and orientations against plans, ensuring maintainability and accessibility once finishes were in place.</li>
+              <li>Identified a critical fire/smoke damper discrepancy — present on one plan but not another, installed in an inaccessible location — and escalated to multiple superintendents.</li>
+              <li>Participated in safety walks, gaining exposure to jobsite safety practices and field risk management.</li>
+            </ul>
+          </div>
+
+          <!-- Pacific Rim Engineering -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Sales Engineering Intern</h3>
+              <span class="exp-item__company">Pacific Rim Engineering</span>
+            </div>
+            <p class="exp-item__meta">San Diego, CA · May 2023 – Aug 2023</p>
+            <ul class="exp-item__details">
+              <li>Supported preconstruction for a large biotech tenant improvement, performing detailed takeoffs for office and lab spaces.</li>
+              <li>Used Bluebeam Revu and Excel to quantify ductwork, piping, and terminal units, feeding quantities into open-book estimates.</li>
+              <li>Applied preconstruction rules of thumb with appropriate safety factors where design information was incomplete.</li>
+              <li>Sat in on strategy sessions with company leadership, evaluating subcontractor partnerships based on scope, specialty, and project risk.</li>
+            </ul>
+          </div>
+
+          <!-- Additive Manufacturing Lab -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Additive Manufacturing Lab Assistant</h3>
+              <span class="exp-item__company">Baylor University</span>
+            </div>
+            <p class="exp-item__meta">Waco, TX · Aug 2025 – Present</p>
+            <ul class="exp-item__details">
+              <li>Evaluate student designs for manufacturability and prescribe fabrication methods across three labs.</li>
+              <li>Operate and maintain a fleet of 15+ printers (Ultimaker, Prusa, Bambu, HP580) and HP-2440 laser cutters.</li>
+              <li>Deliver rapid DFM feedback and creative redesigns under tight deadlines — including part sectioning to overcome hardware limitations.</li>
+              <li>Maintain high equipment uptime through preventive maintenance and troubleshooting of high-performance materials.</li>
+              <li>Fabricate prototypes from engineering drawings via laser cutters and machine shop tools.</li>
+            </ul>
+          </div>
+
+          <!-- Teaching Fellow -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Engineering Teaching Fellow</h3>
+              <span class="exp-item__company">Baylor University</span>
+            </div>
+            <p class="exp-item__meta">Waco, TX · Aug 2023 – Present (4 semesters)</p>
+            <ul class="exp-item__details">
+              <li>Co-designed labs and instructional materials for core engineering courses, tailored for diverse learning styles.</li>
+              <li>Collaborated with industry partners to create hands-on projects bridging theory and real-world practice.</li>
+              <li>Acted as liaison between students and faculty, clarifying complex topics and mentoring younger engineers.</li>
+            </ul>
+          </div>
+
+          <!-- Ambassador -->
+          <div class="exp-item fade-in">
+            <div class="exp-item__header">
+              <h3 class="exp-item__title">Engineering Ambassador</h3>
+              <span class="exp-item__company">Baylor University</span>
+            </div>
+            <p class="exp-item__meta">Waco, TX · Aug 2023 – Present</p>
+            <ul class="exp-item__details">
+              <li>Represented the School of Engineering and Computer Science to prospective students and families.</li>
+              <li>Led tours of labs and facilities and supported scholarship and recruitment events.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section" id="skills" style="background: var(--color-surface-2);">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Skills</p>
+          <h2 class="section-title">Technical Competencies</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-group fade-in">
+            <svg class="skill-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 2v20"/><path d="M17 2v20"/><path d="M2 12h20"/></svg>
+            <h3 class="skill-group__title">Mechanical Design &amp; CAD</h3>
+            <p class="skill-group__context">Full assembly modeling through detailed drawings with GD&T. Designed capstone packaging line, mechanism demonstrators, and HVAC layouts.</p>
+            <div class="skill-group__list">
+              <span class="skill-tag">SolidWorks</span>
+              <span class="skill-tag">AutoCAD</span>
+              <span class="skill-tag">Inventor</span>
+              <span class="skill-tag">Revit</span>
+              <span class="skill-tag">Blender</span>
+              <span class="skill-tag">GD&T</span>
+              <span class="skill-tag">DFM</span>
+              <span class="skill-tag">DFT</span>
+            </div>
+          </div>
+
+          <div class="skill-group fade-in">
+            <svg class="skill-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <h3 class="skill-group__title">Analysis &amp; Simulation</h3>
+            <p class="skill-group__context">FEA for fatigue and stress. MATLAB/Simulink for controls and dynamic systems. LabVIEW for data acquisition.</p>
+            <div class="skill-group__list">
+              <span class="skill-tag">MATLAB</span>
+              <span class="skill-tag">Simulink</span>
+              <span class="skill-tag">SolidWorks FEA</span>
+              <span class="skill-tag">NI LabVIEW</span>
+              <span class="skill-tag">Hand Calculations</span>
+              <span class="skill-tag">EnergyPro</span>
+              <span class="skill-tag">Trane TRACE</span>
+              <span class="skill-tag">Carrier HAP</span>
+            </div>
+          </div>
+
+          <div class="skill-group fade-in">
+            <svg class="skill-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <h3 class="skill-group__title">Manufacturing &amp; Prototyping</h3>
+            <p class="skill-group__context">Fleet management of 15+ printers and laser cutters. Hands-on fabrication from band saws to SLS. 300+ ornaments with near-zero failure rate.</p>
+            <div class="skill-group__list">
+              <span class="skill-tag">FDM / SLA / SLS</span>
+              <span class="skill-tag">HP Multi Jet Fusion</span>
+              <span class="skill-tag">Laser Cutting</span>
+              <span class="skill-tag">Machining</span>
+              <span class="skill-tag">Soldering</span>
+              <span class="skill-tag">Preventive Maintenance</span>
+              <span class="skill-tag">Kerf Calibration</span>
+            </div>
+          </div>
+
+          <div class="skill-group fade-in">
+            <svg class="skill-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+            <h3 class="skill-group__title">Automation &amp; Software</h3>
+            <p class="skill-group__context">Arduino sensor integration for capstone. LLM API integrations for scheduling and job search tools. Version control with GitHub.</p>
+            <div class="skill-group__list">
+              <span class="skill-tag">Arduino</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">LLM APIs</span>
+              <span class="skill-tag">OpenAI / Google AI</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Web Development</span>
+            </div>
+          </div>
+
+          <div class="skill-group fade-in">
+            <svg class="skill-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <h3 class="skill-group__title">Documentation &amp; Collaboration</h3>
+            <p class="skill-group__context">RFIs, submittals, equipment schedules, and technical reports. Coordination across contractors, architects, vendors, and faculty.</p>
+            <div class="skill-group__list">
+              <span class="skill-tag">Procore</span>
+              <span class="skill-tag">Bluebeam Revu</span>
+              <span class="skill-tag">Excel</span>
+              <span class="skill-tag">Technical Writing</span>
+              <span class="skill-tag">RFIs</span>
+              <span class="skill-tag">Title 24</span>
+              <span class="skill-tag">Teams / Slack</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & CREDENTIALS ==================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Education</p>
+          <h2 class="section-title">Education &amp; Credentials</h2>
+        </div>
+
+        <div class="edu-grid">
+
+          <!-- Degree -->
+          <div class="edu-card fade-in">
+            <h3 class="edu-card__school">Baylor University</h3>
+            <p class="edu-card__degree">B.S. Mechanical Engineering · Minor in Business Administration</p>
+            <div class="edu-card__details">
+              <span>Expected May 2026</span>
+              <span>GPA: 3.82</span>
+              <span>Dean's List — 6 consecutive semesters</span>
+            </div>
+
+            <div class="awards-section">
+              <h3>Awards &amp; Scholarships</h3>
+              <ul class="awards-list" role="list">
+                <li>Baylor Distinction Award</li>
+                <li>Texas Professional Engineers Scholarship</li>
+                <li>William Mearse Scholarship</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="edu-card fade-in">
+            <div class="fe-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              FE Mechanical — NCEES
+            </div>
+
+            <div class="cert-list">
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>OSHA 30-Hour Outreach Training</span>
+              </div>
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Six Sigma White Belt</span>
+              </div>
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>First Aid Certified</span>
+              </div>
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Baylor Lab Safety Annual Update</span>
+              </div>
+              <div class="cert-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Baylor Hazardous Waste Training</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__inner fade-in">
+          <h2 class="contact__heading">Let's Connect</h2>
+          <p class="contact__desc">
+            I'm actively seeking roles in mechanical design, HVAC/MEP, and manufacturing&nbsp;/&nbsp;automation engineering. Open to opportunities where I can contribute hands-on engineering work from day one.
+          </p>
+          <div class="contact__links">
+            <button class="contact__link contact__link--primary" id="copy-email-btn" aria-label="Copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span id="copy-email-label">benmallory2003@gmail.com</span>
+            </button>
+            <a href="https://www.linkedin.com/in/ben-mallory" target="_blank" rel="noopener noreferrer" class="contact__link contact__link--secondary">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      &copy; 2026 Ben Mallory. Built with precision.
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script defer>
+    (function() {
+      'use strict';
+
+      // --- Dark mode toggle ---
+      const toggle = document.querySelector('[data-theme-toggle]');
+      const root = document.documentElement;
+      let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+      updateToggleIcon();
+
+      toggle.addEventListener('click', function() {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+        updateToggleIcon();
+      });
+
+      function updateToggleIcon() {
+        toggle.setAttribute('aria-label', 'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' mode');
+        toggle.innerHTML = theme === 'dark'
+          ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+          : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      }
+
+      // --- Mobile menu ---
+      const menuBtn = document.querySelector('.mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      const closeBtn = document.querySelector('.mobile-nav__close');
+
+      menuBtn.addEventListener('click', function() {
+        mobileNav.classList.add('open');
+        mobileNav.setAttribute('aria-hidden', 'false');
+        menuBtn.setAttribute('aria-expanded', 'true');
+        closeBtn.focus();
+      });
+
+      function closeMobileNav() {
+        mobileNav.classList.remove('open');
+        mobileNav.setAttribute('aria-hidden', 'true');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      closeBtn.addEventListener('click', closeMobileNav);
+      mobileNav.querySelectorAll('a').forEach(function(a) {
+        a.addEventListener('click', closeMobileNav);
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+          closeMobileNav();
+          menuBtn.focus();
+        }
+      });
+
+      // --- Scroll-aware nav ---
+      var lastScroll = 0;
+      var nav = document.querySelector('.nav');
+      window.addEventListener('scroll', function() {
+        var current = window.scrollY;
+        if (current > 200 && current > lastScroll) {
+          nav.classList.add('nav--hidden');
+        } else {
+          nav.classList.remove('nav--hidden');
+        }
+        lastScroll = current;
+      }, { passive: true });
+
+      // --- Active nav link highlighting ---
+      var sections = document.querySelectorAll('section[id]');
+      var navLinks = document.querySelectorAll('.nav__links a');
+
+      function updateActiveLink() {
+        var scrollPos = window.scrollY + 120;
+        sections.forEach(function(section) {
+          var top = section.offsetTop;
+          var height = section.offsetHeight;
+          var id = section.getAttribute('id');
+          if (scrollPos >= top && scrollPos < top + height) {
+            navLinks.forEach(function(link) {
+              link.classList.remove('active');
+              if (link.getAttribute('href') === '#' + id) {
+                link.classList.add('active');
+              }
+            });
+          }
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveLink, { passive: true });
+      updateActiveLink();
+
+      // --- Copy email to clipboard ---
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          var email = 'benmallory2003@gmail.com';
+          navigator.clipboard.writeText(email).then(function() {
+            copyLabel.textContent = 'Copied!';
+            setTimeout(function() { copyLabel.textContent = email; }, 2000);
+          }).catch(function() {
+            // Fallback: select from a temporary input
+            var tmp = document.createElement('input');
+            tmp.value = email;
+            document.body.appendChild(tmp);
+            tmp.select();
+            document.execCommand('copy');
+            document.body.removeChild(tmp);
+            copyLabel.textContent = 'Copied!';
+            setTimeout(function() { copyLabel.textContent = email; }, 2000);
+          });
+        });
+      }
+
+      // --- Fade-in fallback (for browsers without scroll-driven animations) ---
+      if (!CSS.supports('animation-timeline', 'scroll()')) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.fade-in').forEach(function(el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
